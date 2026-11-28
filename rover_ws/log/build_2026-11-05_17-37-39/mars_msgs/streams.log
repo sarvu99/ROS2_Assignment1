@@ -1,0 +1,17 @@
+[0.008s] Invoking command in '/home/sarvagya-bohra/rover_ws/build/mars_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/sarvagya-bohra/rover_ws/install/rover_power:/opt/ros/jazzy /usr/bin/cmake /home/sarvagya-bohra/rover_ws/src/mars_msgs -DCMAKE_INSTALL_PREFIX=/home/sarvagya-bohra/rover_ws/install/mars_msgs
+[0.018s] -- Found geometry_msgs: 5.3.8 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[0.287s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.310s] -- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.316s] -- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.324s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.332s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.357s] -- Found rosidl_default_generators: 1.6.1 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[0.364s] -- Found rosidl_adapter: 4.6.9 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[0.365s] [31mCMake Error at /opt/ros/jazzy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:59 (message):
+[0.365s]   rosidl_generate_interfaces() called without any interface files
+[0.365s] Call Stack (most recent call first):
+[0.365s]   CMakeLists.txt:14 (rosidl_generate_interfaces)
+[0.365s] 
+[0.365s] [0m
+[0.365s] -- Configuring incomplete, errors occurred!
+[0.369s] Invoked command in '/home/sarvagya-bohra/rover_ws/build/mars_msgs' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/sarvagya-bohra/rover_ws/install/rover_power:/opt/ros/jazzy /usr/bin/cmake /home/sarvagya-bohra/rover_ws/src/mars_msgs -DCMAKE_INSTALL_PREFIX=/home/sarvagya-bohra/rover_ws/install/mars_msgs

@@ -1,0 +1,19 @@
+running develop
+running egg_info
+writing rover_nav.egg-info/PKG-INFO
+writing dependency_links to rover_nav.egg-info/dependency_links.txt
+writing entry points to rover_nav.egg-info/entry_points.txt
+writing requirements to rover_nav.egg-info/requires.txt
+writing top-level names to rover_nav.egg-info/top_level.txt
+reading manifest file 'rover_nav.egg-info/SOURCES.txt'
+writing manifest file 'rover_nav.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/sarvagya-bohra/rover_ws/install/rover_nav/lib/python3.12/site-packages/rover-nav.egg-link (link to .)
+Installing drive_node script to /home/sarvagya-bohra/rover_ws/install/rover_nav/lib/rover_nav
+Installing odom_node script to /home/sarvagya-bohra/rover_ws/install/rover_nav/lib/rover_nav
+
+Installed /home/sarvagya-bohra/rover_ws/build/rover_nav
+running symlink_data
+symbolically linking /home/sarvagya-bohra/rover_ws/build/rover_nav/resource/rover_nav -> /home/sarvagya-bohra/rover_ws/install/rover_nav/share/ament_index/resource_index/packages
+symbolically linking /home/sarvagya-bohra/rover_ws/build/rover_nav/package.xml -> /home/sarvagya-bohra/rover_ws/install/rover_nav/share/rover_nav
+symbolically linking /home/sarvagya-bohra/rover_ws/build/rover_nav/launch/nav.launch.py -> /home/sarvagya-bohra/rover_ws/install/rover_nav/share/rover_nav/launch

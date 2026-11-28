@@ -1,0 +1,1 @@
+/home/sarvagya-bohra/rover_ws/build/mars_msgs/ament_cmake_environment_hooks/local_setup.bash

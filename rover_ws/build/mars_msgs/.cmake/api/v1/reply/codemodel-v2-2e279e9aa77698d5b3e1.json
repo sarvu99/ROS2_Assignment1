@@ -1,0 +1,267 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-583009d09b2e31f18545.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						15,
+						16,
+						17,
+						18,
+						19
+					]
+				},
+				{
+					"build" : "mars_msgs__py",
+					"jsonFile" : "directory-mars_msgs__py-f7e5ead56b04730d569a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/sarvagya-bohra/rover_ws/build/mars_msgs/mars_msgs__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				},
+				{
+					"build" : "mars_msgs__rs",
+					"jsonFile" : "directory-mars_msgs__rs-1ef708be952578fb41ad.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/sarvagya-bohra/rover_ws/build/mars_msgs/mars_msgs__rs",
+					"targetIndexes" : 
+					[
+						14
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2
+					],
+					"name" : "mars_msgs",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_mars_msgs_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_mars_msgs_egg-5769537bf7f089833e32.json",
+					"name" : "ament_cmake_python_build_mars_msgs_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_symlink_mars_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_symlink_mars_msgs-3b0ad833f3c78d932682.json",
+					"name" : "ament_cmake_python_symlink_mars_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mars_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mars_msgs-6a2aaef5e0004f06567f.json",
+					"name" : "mars_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mars_msgs__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mars_msgs__cpp-28b434dc1d4124a14a7c.json",
+					"name" : "mars_msgs__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "mars_msgs__py::@3aabd160b0a0b832b0ed",
+					"jsonFile" : "target-mars_msgs__py-227d8b0654cd32662ac8.json",
+					"name" : "mars_msgs__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mars_msgs__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mars_msgs__rosidl_generator_c-27e299345dc02f5e115e.json",
+					"name" : "mars_msgs__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mars_msgs__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mars_msgs__rosidl_generator_py-7e4787a9367e1751cd6b.json",
+					"name" : "mars_msgs__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mars_msgs__rosidl_generator_type_description::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mars_msgs__rosidl_generator_type_description-485870ecdc24fca45f75.json",
+					"name" : "mars_msgs__rosidl_generator_type_description",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mars_msgs__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mars_msgs__rosidl_typesupport_c-63d9edf03bc869c95119.json",
+					"name" : "mars_msgs__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mars_msgs__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mars_msgs__rosidl_typesupport_cpp-901035ae8ff1abbee579.json",
+					"name" : "mars_msgs__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mars_msgs__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mars_msgs__rosidl_typesupport_fastrtps_c-61c404a22ffa0387723c.json",
+					"name" : "mars_msgs__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mars_msgs__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mars_msgs__rosidl_typesupport_fastrtps_cpp-4db2361f19b3d30e5351.json",
+					"name" : "mars_msgs__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mars_msgs__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mars_msgs__rosidl_typesupport_introspection_c-6e630a7263b5e23829b5.json",
+					"name" : "mars_msgs__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mars_msgs__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mars_msgs__rosidl_typesupport_introspection_cpp-326c166c723e6646e95e.json",
+					"name" : "mars_msgs__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "mars_msgs__rs::@3ccc453781f479acd5c4",
+					"jsonFile" : "target-mars_msgs__rs-dd73977ed2c51ccadbb2.json",
+					"name" : "mars_msgs__rs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mars_msgs_s__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mars_msgs_s__rosidl_typesupport_c-c787c492632a4c8d9a1b.json",
+					"name" : "mars_msgs_s__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mars_msgs_s__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mars_msgs_s__rosidl_typesupport_fastrtps_c-1b409fd611b233a6d27f.json",
+					"name" : "mars_msgs_s__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mars_msgs_s__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mars_msgs_s__rosidl_typesupport_introspection_c-bf2a2fbd7c20b387673f.json",
+					"name" : "mars_msgs_s__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mars_msgs_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mars_msgs_uninstall-0e382635c308bedddd84.json",
+					"name" : "mars_msgs_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-d109b87a73a87c31e271.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/sarvagya-bohra/rover_ws/build/mars_msgs",
+		"source" : "/home/sarvagya-bohra/rover_ws/src/mars_msgs"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

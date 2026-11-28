@@ -1,0 +1,19 @@
+[1.391s] Invoking command in '/home/sarvagya-bohra/rover_ws/build/rover_power': PYTHONPATH=/home/sarvagya-bohra/rover_ws/build/rover_power/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sarvagya-bohra/rover_ws/install/rover_power/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/sarvagya-bohra/rover_ws/build/rover_power/build --no-deps symlink_data
+[1.609s] running develop
+[1.729s] running egg_info
+[1.740s] writing rover_power.egg-info/PKG-INFO
+[1.741s] writing dependency_links to rover_power.egg-info/dependency_links.txt
+[1.741s] writing entry points to rover_power.egg-info/entry_points.txt
+[1.741s] writing requirements to rover_power.egg-info/requires.txt
+[1.741s] writing top-level names to rover_power.egg-info/top_level.txt
+[1.766s] reading manifest file 'rover_power.egg-info/SOURCES.txt'
+[1.767s] writing manifest file 'rover_power.egg-info/SOURCES.txt'
+[1.778s] running build_ext
+[1.778s] Creating /home/sarvagya-bohra/rover_ws/install/rover_power/lib/python3.12/site-packages/rover-power.egg-link (link to .)
+[1.779s] Installing health_node script to /home/sarvagya-bohra/rover_ws/install/rover_power/lib/rover_power
+[1.779s] Installing monitor_node script to /home/sarvagya-bohra/rover_ws/install/rover_power/lib/rover_power
+[1.779s] Installing power_node script to /home/sarvagya-bohra/rover_ws/install/rover_power/lib/rover_power
+[1.779s] 
+[1.779s] Installed /home/sarvagya-bohra/rover_ws/build/rover_power
+[1.779s] running symlink_data
+[1.814s] Invoked command in '/home/sarvagya-bohra/rover_ws/build/rover_power' returned '0': PYTHONPATH=/home/sarvagya-bohra/rover_ws/build/rover_power/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sarvagya-bohra/rover_ws/install/rover_power/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/sarvagya-bohra/rover_ws/build/rover_power/build --no-deps symlink_data
