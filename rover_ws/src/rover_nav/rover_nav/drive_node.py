@@ -62,6 +62,8 @@ class DriveNode(Node):
             self.speed_scale = 0.0
 
     def publish_velocity(self):
+        if self.pub is None:        # MISSION: we do not own /cmd_vel
+            return
         self.pub.publish(self.current_twist)
 
     def update_velocity(self):

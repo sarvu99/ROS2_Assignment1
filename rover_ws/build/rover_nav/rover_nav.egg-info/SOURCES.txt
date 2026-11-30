@@ -18,6 +18,7 @@ rover_nav/drive_node.py
 rover_nav/mission_client.py
 rover_nav/navigator_node.py
 rover_nav/odom_node.py
+rover_nav/square_test.py
 rover_nav.egg-info/PKG-INFO
 rover_nav.egg-info/SOURCES.txt
 rover_nav.egg-info/dependency_links.txt
