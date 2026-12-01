@@ -1,1 +1,0 @@
-/home/sarvagya-bohra/rover_ws/src/mars_msgs/msg/RoverOdometry.msg

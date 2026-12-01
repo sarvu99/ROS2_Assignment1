@@ -1,1 +1,0 @@
-/home/sarvagya-bohra/rover_ws/build/mars_msgs/rosidl_typesupport_introspection_c/mars_msgs/msg/detail/rover_odometry__rosidl_typesupport_introspection_c.h

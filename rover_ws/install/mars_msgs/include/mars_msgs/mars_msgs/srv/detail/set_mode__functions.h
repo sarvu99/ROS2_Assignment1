@@ -1,1 +1,0 @@
-/home/sarvagya-bohra/rover_ws/build/mars_msgs/rosidl_generator_c/mars_msgs/srv/detail/set_mode__functions.h

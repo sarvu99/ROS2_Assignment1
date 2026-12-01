@@ -1,1 +1,0 @@
-/home/sarvagya-bohra/rover_ws/build/mars_msgs/rosidl_generator_c/mars_msgs/msg/rover_odometry.h

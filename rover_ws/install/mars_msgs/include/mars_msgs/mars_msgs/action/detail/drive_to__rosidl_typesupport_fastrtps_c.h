@@ -1,1 +1,0 @@
-/home/sarvagya-bohra/rover_ws/build/mars_msgs/rosidl_typesupport_fastrtps_c/mars_msgs/action/detail/drive_to__rosidl_typesupport_fastrtps_c.h
