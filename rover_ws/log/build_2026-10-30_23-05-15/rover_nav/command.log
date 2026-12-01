@@ -1,1 +1,0 @@
-Invoking command in '/home/sarvagya-bohra/rover_ws/build/rover_nav': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/sarvagya-bohra/rover_ws/install/rover_power:/opt/ros/jazzy /usr/bin/cmake --build /home/sarvagya-bohra/rover_ws/build/rover_nav -- -j12 -l12
