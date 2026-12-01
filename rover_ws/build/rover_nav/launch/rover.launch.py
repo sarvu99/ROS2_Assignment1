@@ -1,1 +1,0 @@
-/home/sarvagya-bohra/rover_ws/src/rover_nav/launch/rover.launch.py

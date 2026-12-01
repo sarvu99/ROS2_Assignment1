@@ -1,8 +1,0 @@
-[console_scripts]
-drive_node = rover_nav.drive_node:main
-health_node = rover_power.health_node:main
-mission_client = rover_nav.mission_client:main
-monitor_node = rover_power.monitor_node:main
-navigator_node = rover_nav.navigator_node:main
-odom_node = rover_nav.odom_node:main
-power_node = rover_power.power_node:main

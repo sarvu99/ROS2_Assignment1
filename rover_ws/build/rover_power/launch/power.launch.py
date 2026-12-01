@@ -1,1 +1,0 @@
-/home/sarvagya-bohra/rover_ws/src/rover_power/launch/power.launch.py
